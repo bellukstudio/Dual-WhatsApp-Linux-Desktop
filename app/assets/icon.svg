@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="112" fill="#0d1512"/>
+  <!-- Back bubble: personal (green), tail bottom-left -->
+  <path d="M148 96h132a52 52 0 0 1 52 52v88a52 52 0 0 1-52 52H190l-52 44v-48a52 52 0 0 1-42-51v-85a52 52 0 0 1 52-52z" fill="#25d366"/>
+  <!-- Front bubble: business (teal), tail bottom-right, separated by a dark outline -->
+  <path d="M232 204h132a52 52 0 0 1 52 52v88a52 52 0 0 1-42 51v48l-52-44H232a52 52 0 0 1-52-52v-91a52 52 0 0 1 52-52z"
+        fill="#4cc3b0" stroke="#0d1512" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Typing dots on the front bubble -->
+  <circle cx="254" cy="300" r="14" fill="#0d1512"/>
+  <circle cx="298" cy="300" r="14" fill="#0d1512"/>
+  <circle cx="342" cy="300" r="14" fill="#0d1512"/>
+</svg>

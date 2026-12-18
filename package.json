@@ -1,0 +1,59 @@
+{
+  "name": "dual-whatsapp-linux-desktop",
+  "version": "1.1.0",
+  "description": "A Linux desktop application for managing both personal and business WhatsApp accounts",
+  "main": "app/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "build": "electron-builder build",
+    "build:linux": "electron-builder build --linux"
+  },
+  "author": {
+  "name": "Bellukchips",
+  "email": "bellukstudio@mail.com"
+  },
+  "build": {
+    "appId": "com.bellukstudio.dualwhatsapp",
+    "productName": "Dual WhatsApp",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "app/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Network",
+      "icon": "app/assets/icon.png"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bellukstudio/Dual-WhatsApp-Linux-Desktop.git"
+  },
+  "keywords": [
+    "whatsapp",
+    "linux",
+    "desktop",
+    "electron",
+    "kde",
+    "opensuse"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bellukstudio/Dual-WhatsApp-Linux-Desktop/issues"
+  },
+  "homepage": "https://github.com/bellukstudio/Dual-WhatsApp-Linux-Desktop#readme",
+  "dependencies": {
+    "electron-store": "^10.0.1"
+  },
+  "devDependencies": {
+    "electron-builder": "^25.1.8",
+    "electron": "^34.0.2"
+  }
+}
